@@ -48,7 +48,6 @@
 **Math Strike: Meteoroid Blast**  
 *Course Final Project — Object-Oriented Programming (OOP 101 / CS-2103) by **Team 11 – Blast Devs***
 
-🎓 **Instructor: MS. FATIMA MARIE P. AGDON**
 ---
 
 ## 📖 2. Project Description
@@ -787,6 +786,10 @@ Built with passion for **OOP 101 (CS-2103)** by **Team 11 – Blast Devs**:
 - 👨‍💻 **Drancel Rosales** — *Game Loop, Target Physics & Core Engine Architecture*
 - 👩‍💻 **Ally** — *Math Problem Generation, Game Modes & Exception Handling*
 - 👨‍💻 **Jian** — *UI Scenes, Scoring Analytics, Procedural Worlds & Audio/Visual Effects*
+
+---
+
+🎓 **Instructor: MS. FATIMA MARIE P. AGDON**
 
 ---
 
