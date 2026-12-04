@@ -43,6 +43,7 @@ public class TitleScene extends Scene {
         PixelFont.centeredShadow(g, "METEOROID BLAST", cx, 168, 5, new Color(0x6ff3ff), Color.BLACK);
         PixelFont.centeredShadow(g, "TYPE THE ANSWER. BLAST THE ROCK. SAVE THE PLANET.", cx, 232, 2, new Color(0xc9bff0), Color.BLACK);
         paintButtons(g, t);
+        PixelFont.centeredShadow(g, "INSTRUCTOR: FATIMA MARIE P. AGDON", cx, 556, 2, new Color(0xffd166), Color.BLACK);
         PixelFont.centeredShadow(g, "TEAM 11 - BLAST DEVS   OOP 101   CS-2103", cx, 576, 2, new Color(0x9a90c0), Color.BLACK);
     }
 }
